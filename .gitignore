@@ -1,0 +1,25 @@
+# Signing keys and secrets
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*credentials*
+keys/
+keystore.properties
+signing.properties
+local.properties
+.env
+.env.*
+
+# Android build artifacts: attach release builds to GitHub Releases instead
+*.apk
+*.aab
+*.apks
+build/
+.gradle/
+
+# OS and editor files
+.DS_Store
+__pycache__/
+*.pyc
