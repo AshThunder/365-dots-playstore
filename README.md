@@ -23,7 +23,7 @@ The app shows a year grid of 365 dots in Months or Dots view, with a unique dail
 ## Before you start
 
 - [ ] Add a contact email wherever this repository says **TODO: contact email**. A business Google Play account displays contact information publicly, so use an address you are comfortable showing.
-- [ ] Host the privacy policy at a public URL and enter it here: **TODO: public privacy policy URL**. See the [hosting instructions](privacy-policy.md#publishing-this-policy-do-not-copy-this-section-to-the-public-page).
+- [x] Privacy policy is hosted on GitHub Pages: https://ashthunder.github.io/365-dots-playstore/privacy-policy.html
 - [ ] Review the graphics in [assets](assets/README.md) and approve or replace the **app icon concept**.
 - [ ] Keep this repository **private**.
 
@@ -80,7 +80,7 @@ Open [Google Play Console](https://play.google.com/console) with Chris Gold's bu
 
 ### 3. Upload to internal testing and set up Play App Signing
 
-The upload key and its passwords are stored privately on Chris's assistant's computer at `/workspace/dots2027-release/keys/`. **Never commit or upload anything from that folder**, and **never lose it**. Keep a separate secure backup of the key and its passwords. Every update must be signed with this same upload key. The `.gitignore` file blocks common key and credential files, but still check `git status` before every commit.
+The upload key and its passwords are stored privately, outside this repository. **Never commit or upload them**, and **never lose them**. Keep a separate secure backup of the key and its passwords. Every update must be signed with this same upload key. The `.gitignore` file blocks common key and credential files, but still check `git status` before every commit.
 
 The AAB from v2027.1.0 is signed by a certificate with this SHA-256 fingerprint, which you can compare with the upload key shown in Play Console:
 
@@ -106,7 +106,7 @@ Open **Policy and programs > App content** (also shown on the app Dashboard).
 
 | Section | What to enter |
 | --- | --- |
-| Privacy policy | **TODO: public privacy policy URL**. The URL must be publicly accessible without signing in. |
+| Privacy policy | https://ashthunder.github.io/365-dots-playstore/privacy-policy.html |
 | Ads | **No**, the app does not contain ads. |
 | Advertising ID | **No**, if asked. |
 | App access | **All functionality is available without special access.** No login or test account is needed. |
@@ -167,7 +167,7 @@ Chris Gold uses a business developer account and has previously published withou
 - [ ] Make and test the change in the Android project.
 - [ ] In the app module's Gradle file, keep `applicationId = "com.chrisgold.dots365"` and increase `versionCode` to a number higher than every previously uploaded build. The first build is `1`, so the next is `2`.
 - [ ] Update `versionName` to the version users should see, for example `2027.1.1`.
-- [ ] Build a signed release AAB with the **same upload key** from `/workspace/dots2027-release/keys/`.
+- [ ] Build a signed release AAB with the **same upload key** (kept privately, outside this repository).
 - [ ] Upload it to internal testing and install it from Google Play as an update over the previous version. Check that existing notes and progress remain.
 - [ ] Promote to production, optionally using a staged rollout such as 10–20%, and add release notes of up to 500 characters.
 - [ ] Update the listing, screenshots, privacy policy and declarations if the release changes what they describe.

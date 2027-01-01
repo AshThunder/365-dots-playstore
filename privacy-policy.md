@@ -51,17 +51,12 @@ For questions about this privacy policy, contact Chris Gold at TODO: contact ema
 - [ ] Replace **TODO: contact email** above and in [privacy-policy.html](privacy-policy.html).
 - [ ] If you choose a different target audience, update the Children section in both files.
 - [ ] If you publish on a different date, change the effective date in both files.
-- [ ] Host the policy at a **public URL**. Google Play requires a privacy policy link that anyone can open without signing in, that is not a PDF or a geo-fenced page, and that names the app or the entity. A link to this private repository will not work.
+- [ ] Host the policy at a **public URL**. Google Play requires a privacy policy link that anyone can open without signing in, that is not a PDF or a geo-fenced page, and that names the app or the entity.
 - [ ] Enter the public URL in Play Console under **App content > Privacy policy**.
 - [ ] Keep the policy available for as long as the app is published.
 
-This repository is private. GitHub Pages for a private repository requires a paid GitHub plan. Free options:
-
-1. **Public GitHub Gist:** go to [gist.github.com](https://gist.github.com/), paste only the policy text (everything above the line in this file), and create a **public** gist. Use the gist's web address. Everything posted there is public.
-2. **Google Sites:** create a site at [sites.google.com](https://sites.google.com/), paste the policy, and publish it so that anyone on the web can view it.
-3. **Free static host:** put `privacy-policy.html` into a folder as `index.html` and deploy that folder to Netlify, Cloudflare Pages or Vercel. Cloudflare Pages and Vercel usually deploy from a Git repository; a separate **public** repository containing only the privacy page also works with GitHub Pages for free. Do not change this repository to public.
-4. **An existing website**, if you have one.
+This repository is public and the policy is served by GitHub Pages from `privacy-policy.html`.
 
 Open the final URL in a private or incognito browser window to confirm that it loads without signing in.
 
-**Public privacy policy URL:** TODO: public privacy policy URL
+**Public privacy policy URL:** https://ashthunder.github.io/365-dots-playstore/privacy-policy.html
